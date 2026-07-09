@@ -1,0 +1,76 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f4f8ff;
+    color: #1f2937;
+}
+
+.navbar-dark {
+    background: linear-gradient(135deg, #0d6efd, #2563eb) !important;
+}
+
+.sidebar {
+    min-height: 100vh;
+    background: #ffffff;
+    border-right: 1px solid #e5e7eb;
+}
+
+.sidebar .nav-link {
+    color: #374151;
+    padding: 0.75rem 1rem;
+    border-radius: 8px;
+    margin-bottom: 0.25rem;
+}
+
+.sidebar .nav-link.active,
+.sidebar .nav-link:hover {
+    background: #e7f1ff;
+    color: #0d6efd;
+}
+
+.main-content {
+    min-height: 100vh;
+}
+
+.page-title {
+    color: #1d4ed8;
+    font-weight: 700;
+}
+
+.card-stat {
+    border: 0;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(37, 99, 235, 0.08);
+}
+
+.card-stat .card-body {
+    padding: 1.5rem;
+}
+
+.table-responsive {
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.table thead {
+    background: #dbeafe;
+}
+
+.btn-primary {
+    background: #2563eb;
+    border-color: #2563eb;
+}
+
+.btn-primary:hover {
+    background: #1d4ed8;
+    border-color: #1d4ed8;
+}
+
+@media print {
+    .sidebar, .navbar, .btn, .no-print {
+        display: none !important;
+    }
+
+    .main-content {
+        padding: 0 !important;
+    }
+}
